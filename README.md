@@ -1,3 +1,3 @@
 # Travel-Blog
 gemeinsames Projekt ( Gruppenarbeit)
-Sebastian Kubitzky
+Julien S.Sebastian Kubitzky
