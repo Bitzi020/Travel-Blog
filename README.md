@@ -1,5 +1,5 @@
 # Travel-Blog
-gemeinsames Projekt ( Gruppenarbeit)
+gemeinsames Projekt ( Gruppenarbeit) <br>
 Team-Namen
 Julien S.
 Sebastian Kubitzky
