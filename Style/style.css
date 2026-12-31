@@ -1,0 +1,26 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+.nav-bar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 102px;
+    margin-left: 146px;
+
+}
+.nav-bar img {
+    height: 72px;
+    width: 72px;
+    margin: 32px 0;
+}
+.nav-bar ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 102px;
+    list-style-type: none;
+}
