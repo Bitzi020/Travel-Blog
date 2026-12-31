@@ -1,3 +1,7 @@
 header {
-    background-color:rgba(78, 164, 135, 1);
+    background-color: rgba(78, 164, 135, 1);
+}
+
+.FAQ details {
+    background-color: rgba(241, 201, 83, 1);
 }
