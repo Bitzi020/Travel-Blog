@@ -4,6 +4,10 @@
     scroll-behavior: smooth;
 }
 
+header {
+    height: 128px;
+}
+
 .nav-bar {
     display: flex;
     flex-direction: row;
