@@ -1,7 +1,19 @@
 header {
     background-color: rgba(78, 164, 135, 1);
 }
+/*header img {
+    background-color: rgba(78, 164, 135, 1);
+} */
 
 .FAQ details {
     background-color: rgba(241, 201, 83, 1);
+}
+
+
+.footer {
+    background-color: rgba(78, 164, 135, 1);
+}
+
+.copyright_footer img {
+    background-color: rgba(78, 164, 135, 1);
 }
